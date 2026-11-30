@@ -91,3 +91,8 @@ body.viewer-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .viewer { animation: none; }
 }
+
+/* Six features in two even rows of three; two columns on tablets, one on phones */
+.grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+@media (max-width: 900px) { .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+@media (max-width: 600px) { .grid-3 { grid-template-columns: 1fr !important; } }
